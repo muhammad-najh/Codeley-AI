@@ -1,0 +1,9 @@
+spring:
+  application:
+    name: lovable-clone
+    description: this is application
+  datasource:
+    url: jdbc:mysql://localhost:3308/codeley_ai_db?useSSL=false&allowPublicKeyRetrieval=true&serverTimezone=UTC
+    username: codeley_user
+    password: codeley_password
+    driver-class-name: com.mysql.cj.jdbc.Driver
